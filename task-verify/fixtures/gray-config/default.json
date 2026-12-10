@@ -1,0 +1,24 @@
+{
+  "grayRouting": {
+    "providers": [
+      {
+        "id": "east",
+        "weight": 40,
+        "timeoutMs": 300,
+        "address": "http://gray-east.local:8081"
+      },
+      {
+        "id": "north",
+        "weight": 35,
+        "timeoutMs": 400,
+        "address": "http://gray-north.local:8082"
+      },
+      {
+        "id": "south",
+        "weight": 25,
+        "timeoutMs": 500,
+        "address": "http://gray-south.local:8083"
+      }
+    ]
+  }
+}

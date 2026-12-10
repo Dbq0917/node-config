@@ -1,0 +1,11 @@
+{
+  "grayRouting": {
+    "providers": [
+      {
+        "id": "east",
+        "weight": 55,
+        "timeoutMs": 250
+      }
+    ]
+  }
+}

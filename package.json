@@ -87,6 +87,7 @@
     "prepublishOnly": "npm run build:types",
     "ci": "npm run types && npm run test",
     "test": "c8 node --no-experimental-strip-types --test",
-    "benchmarks": "node --allow-natives-syntax --expose-gc benchmarks/index.js"
+    "benchmarks": "node --allow-natives-syntax --expose-gc benchmarks/index.js",
+    "verify:gray-routing": "node --test test/32-gray-routing.test.mjs && node task-verify/acceptance.mjs && node task-verify/bench.mjs"
   }
 }

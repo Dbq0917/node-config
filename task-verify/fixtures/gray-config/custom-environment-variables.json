@@ -1,0 +1,8 @@
+{
+  "grayRouting": {
+    "disabledIds": {
+      "__name": "GRAY_ROUTING_DISABLED_IDS",
+      "__format": "json"
+    }
+  }
+}
